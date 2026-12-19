@@ -5,8 +5,12 @@
   "targets": [
     {"track": "stable", "nginx": "1.30.8", "base": "nginx:{v}", "name": "nginx.org-{v}", "image": "nginx{v}"},
     {"track": "stable", "nginx": "1.30.8", "base": "nginx:{v}-alpine", "name": "nginx.org-{v}-alpine", "image": "nginx{v}-alpine"},
+    {"track": "stable", "nginx": "1.30.9", "base": "nginx:{v}", "name": "nginx.org-{v}", "image": "nginx{v}"},
+    {"track": "stable", "nginx": "1.30.9", "base": "nginx:{v}-alpine", "name": "nginx.org-{v}-alpine", "image": "nginx{v}-alpine"},
     {"track": "mainline", "nginx": "1.31.10", "base": "nginx:{v}", "name": "nginx.org-{v}", "image": "nginx{v}"},
     {"track": "mainline", "nginx": "1.31.10", "base": "nginx:{v}-alpine", "name": "nginx.org-{v}-alpine", "image": "nginx{v}-alpine"},
+    {"track": "mainline", "nginx": "1.31.11", "base": "nginx:{v}", "name": "nginx.org-{v}", "image": "nginx{v}"},
+    {"track": "mainline", "nginx": "1.31.11", "base": "nginx:{v}-alpine", "name": "nginx.org-{v}-alpine", "image": "nginx{v}-alpine"},
     {"track": "debian12", "nginx": "1.22.1", "base": "debian:bookworm", "name": "debian12-nginx{v}", "distro": "1"},
     {"track": "debian13", "nginx": "1.26.3", "base": "debian:trixie", "name": "debian13-nginx{v}", "distro": "1"},
     {"track": "ubuntu22.04", "nginx": "1.18.0", "base": "ubuntu:22.04", "name": "ubuntu22.04-nginx{v}", "distro": "1"},
